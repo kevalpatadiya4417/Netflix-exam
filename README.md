@@ -4,7 +4,7 @@ A Netflix-inspired website homepage created using HTML and CSS. This project is 
 
 live demo : https://elaborate-sherbet-b9aff3.netlify.app/
 
-Explanation video :
+Explanation video : https://drive.google.com/file/d/1QuLBj2fcl46_FKvthofvZqmHA0h2tdtg/view?usp=sharing
 
 ## 🚀 Features
 
