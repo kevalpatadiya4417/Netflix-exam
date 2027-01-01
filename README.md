@@ -2,7 +2,7 @@
 
 A Netflix-inspired website homepage created using HTML and CSS. This project is designed to practice frontend web development and recreate the look and feel of the Netflix landing page.
 
-live demo : https://elaborate-sherbet-b9aff3.netlify.app/
+live demo : https://netflix-exam-sigma.vercel.app/
 
 Explanation video : https://drive.google.com/file/d/1QuLBj2fcl46_FKvthofvZqmHA0h2tdtg/view?usp=sharing
 
